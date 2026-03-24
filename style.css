@@ -1,0 +1,242 @@
+body {
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+  transition: 0.4s;
+}
+.dark {
+  background: white;
+  color: black;
+}
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+  animation: float 3s infinite ease-in-out;
+}
+.logo img {
+  transition: 0.3s;
+}
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  background-size: cover;
+  background-position: center;
+}
+.carousel img {
+  height: 600px;
+  object-fit: cover;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  padding: 20px;
+}
+.carousel-caption {
+  bottom: 35%;
+}
+.carousel-caption h1 {
+  color: white;
+  text-shadow: 2px 2px 10px black;
+  font-weight: bold;
+}
+.carousel-caption h1 {
+  font-size: 60px;
+  font-weight: bold;
+}
+.carousel-caption p {
+  color: white;
+  font-size: 20px;
+  text-shadow: 2px 2px 10px black;
+}
+.carousel-caption {
+  bottom: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 100%;
+}
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+}
+.card {
+  background: #1c1c1c;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+.card h3 {
+  color: #4dabff;
+  font-size: 35px;
+  font-weight: bold;
+}
+.logo img:hover {
+  transform: scale(1.1);
+}
+@keyframes float {
+  0% {
+    transform: translateY(0)
+  }
+  50% {
+    transform: translateY(-5px)
+  }
+  100% {
+    transform: translateY(0)
+  }
+}
+.card {
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.08) rotate(1deg);
+}
+form {
+  max-width: 500px;
+  margin: auto;
+}
+.form-animate {
+  animation: fadeUp 1s;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.section-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  padding: 30px;
+  margin-top: 30px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.25);
+}
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+.section-text {
+  color: #ddd;
+  line-height: 1.9;
+  font-size: 17px;
+}
+.info-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  height: 100%;
+  transition: 0.3s;
+}
+.info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 18px rgba(0, 123, 255, 0.35);
+}
+.info-card h4 {
+  color: #4db8ff;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.timeline {
+  position: relative;
+  margin-top: 20px;
+}
+.timeline-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid #4db8ff;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+.timeline-item h5 {
+  color: #4db8ff;
+  font-weight: bold;
+}
+.product-detail-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  height: 100%;
+  transition: 0.3s;
+}
+.product-detail-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 18px rgba(0, 123, 255, 0.3);
+}
+.product-detail-card h4 {
+  color: #4db8ff;
+  margin-bottom: 12px;
+}
+.contact-info-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  height: 100%;
+}
+.contact-info-box h4 {
+  color: #4db8ff;
+  margin-bottom: 15px;
+}
+.faq-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.faq-item h5 {
+  color: #4db8ff;
+  margin-bottom: 8px;
+}
+.map-box iframe {
+  border-radius: 15px;
+  width: 100%;
+  height: 350px;
+  border: 0;
+}
+.page-banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('google.png');
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.page-banner h1 {
+  font-size: 45px;
+  font-weight: bold;
+  color: white;
+}
+.page-banner p {
+  color: #eee;
+  font-size: 18px;
+}
